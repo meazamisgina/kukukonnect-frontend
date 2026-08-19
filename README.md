@@ -286,4 +286,4 @@ The workflow:
 
 KukuKonnect consists of a frontend application, backend services, and connected IoT hardware working together as one system.
 
-The frontend repository contains the web/PWA application and real-time monitoring interface, while the backend repository contains the Django API and data layer.
+The frontend repository contains the web/PWA application and real-time monitoring interface, while the [backend repository](https://github.com/meazamisgina/kukukonnect-backend) contains the Django API and data layer.
